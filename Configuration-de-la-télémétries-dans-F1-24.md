@@ -1,1 +1,1 @@
-# Configuration de la télémétries dans F1 24
+# Configuration de la télémétrie dans F1 24
