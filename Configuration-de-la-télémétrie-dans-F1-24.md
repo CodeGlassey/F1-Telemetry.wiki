@@ -9,32 +9,47 @@
 _Pas besoin de paramètré "PERIPHERALS" car ce n'est pas lié au telemetrie. Cela sert à piloter du hardware externe spécifique (leds sur volant, écran spécifique,...)._
 
 
-1. UDP Telemetry:
+#### UDP Telemetry:
+
 Si activé, le jeu envoie des paquets UDP contenant la télémétrie.
 
-2. UDP Broadcast Mode:
+
+#### UDP Broadcast Mode:
+
 Off -> envoie vers une IP spécifique.
 On -> Broadcast réseau (ex. plusieurs appareils qui écoutent en même temps).
 
-3. UDP IP Address:
+
+#### UDP IP Address:
+
 IP de la machine qui reçoit les données.
 
-4. UDP Port:
+
+#### UDP Port:
+
 Port réseau utilisé pour envoyer les paquets.
 
-5. UDP Send Rate:
+
+#### UDP Send Rate:
+
 Fréquence d'envoi des paquets (en Hertz)
 Plus le paramètre est élevé, plus les paquets sont lourds (mais plus précis.)
 20 Hz est le paramètre standard.
 
-6. UDP Format:
+
+#### UDP Format:
+
 Définie la version du protocole de données.
 
-7. Your Telemetry
+
+#### Your Telemetry:
+
 Restricted -> Données limitées (en partie online, plus sécurisé)
 Public -> Toutes les données disponible
 
-8. Show player names
+
+#### Show player names:
+
 Affiche ou non les noms des joueurs dans les données.
 
 
