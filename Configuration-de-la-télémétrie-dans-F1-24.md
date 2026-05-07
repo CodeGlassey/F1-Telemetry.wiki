@@ -56,6 +56,8 @@ Affiche ou non les noms des joueurs dans les données.
 
 
 ## Bibliographie
+[data_output_telemetryf124.pdf](https://github.com/user-attachments/files/27487516/data_output_telemetryf124.pdf)
+
 
 * [SIMRIG Documentation](https://www.simrig.se/documentation/control-center/game-setup/f1-2024-console.html)
 Information réglage "Telemetry Settings" 
